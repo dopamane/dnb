@@ -22,10 +22,7 @@ library
   ghc-options:      -Wall -O2
   hs-source-dirs:   lib
   exposed-modules:  Sound.DNB
-  build-depends:
-    base < 5,
-    binary,
-    rap
+  build-depends:    base < 5
 
 executable dnb
   default-language: Haskell2010
@@ -39,6 +36,7 @@ executable dnb
     binary,
     bytestring,
     dnb,
+    optparse-applicative,
     rap,
     wav
 

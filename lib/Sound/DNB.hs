@@ -22,5 +22,5 @@ kickPitch sr = sin . ((2*pi)*) <$> scanl' acc 0 fs
 
 wrap :: Double -> Double
 wrap d
-  | d > 1 = d - 1
+  | d >= 1 = d - 1
   | otherwise = d
