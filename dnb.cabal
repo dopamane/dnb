@@ -39,7 +39,8 @@ executable dnb
     binary,
     bytestring,
     dnb,
-    rap
+    rap,
+    wav
 
 test-suite test
     ghc-options:      -Wall -O2 -threaded
